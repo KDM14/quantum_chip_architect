@@ -34,6 +34,7 @@ The application is built using a modern, decoupled full-stack architecture:
 - **Star**: Features a central "hub" qubit connected to surrounding outer qubits. Best for fast multi-qubit entanglement.
 - **Line**: A simple 1D array. Best for basic testing and calibration.
 
+<img width="2798" height="1618" alt="Screenshot_2026-05-25_at_5 02 51_PM" src="https://github.com/user-attachments/assets/21318878-bc90-446e-b4a0-697236721120" />
 ### How to Run
 
 1. Open your terminal and navigate to the project directory:
